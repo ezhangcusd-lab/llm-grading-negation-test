@@ -1,0 +1,9 @@
+2026-12-06 negation-heavy exams (--neg: >= half "Which ... is NOT"). Generators: Luna (gpt-6-luna high, codex) and Gemma 4 26B-A4B IQ4_XS (llama-server, MacBook, reasoning off).
+Graders: Luna low + Gemma 26B, 2 exams x 30 q per generator, star + separate, 3 runs. Raw: results_neg.jsonl, exams_neg_{luna,gemma26}/, run_neg.sh/.log
+Negation questions written: Luna 17+19 = 36/60, Gemma 16+15 = 31/60.
+All 48 gradings: parsed 100%, swaps 0%, key disagreements 0%.
+Only deductions: Luna-low star on Gemma exams, 6 lines "student: X | correct: X | grade: incorrect" (self-contradictory). The flagged
+questions were mostly flawed keys (Q13 NN = "biological model of the human brain", Q23 NN purpose = "mimic biological neurons").
+Claude read all 67 negation keys: all defensible; debatable: gemma0 Q17 (electricity cost NOT an ethical concern; gemma1 Q10 says energy
+use IS one), gemma1 Q6 (stock prediction from news can use NLP). Caveat: distractors are mostly absurd (plate tectonics, mechanical
+gears), so the negation questions are easy; a fair test needs plausible distractors. Definition-question weakness persists in Gemma 26B.

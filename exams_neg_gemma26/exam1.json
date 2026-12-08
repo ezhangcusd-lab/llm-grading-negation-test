@@ -1,0 +1,306 @@
+{
+ "generator": "llama:gemma4-26b-iq4xs",
+ "raw": "1. What is the primary goal of Artificial Intelligence?\na) To build machines that can perform tasks requiring human intelligence\nb) To create hardware that is faster than human biological processing\nc) To replace all human jobs with automated systems\nd) To develop software that can only perform mathematical calculations\nAnswer: a\n\n2. Which of the following is NOT a subfield of Artificial Intelligence?\na) Machine Learning\nb) Natural Language Processing\nc) Quantum Chemistry\nd) Computer Vision\nAnswer: c\n\n3. In the context of Machine Learning, what is \"Supervised Learning\"?\na) A model that learns without any labeled data\nb) A model that learns from a labeled dataset containing input-output pairs\nc) A system that learns through trial and error via rewards\nd) A process where humans manually code every rule for the machine\nAnswer: b\n\n4. Which of the following is NOT a characteristic of Narrow AI (Weak AI)?\na) It is designed to perform a specific task\nb) It can outperform humans in its specific domain\nc) It possesses consciousness and self-awareness\nd) It operates under a limited set of constraints\nAnswer: c\n\n5. What does the term \"Neural Network\" refer to in AI?\na) A biological system of neurons in the human brain\nb) A mathematical model inspired by the structure of biological neurons\nc) A method for connecting computers via high-speed cables\nd) A type of database used for storing large amounts of text\nAnswer: b\n\n6. Which of the following is NOT a common application of Natural Language Processing (NLP)?\na) Sentiment analysis of social media posts\nb) Machine translation between languages\nc) Real-time speech-to-text transcription\nd) Predicting the stock market based on numerical trends\nAnswer: d\n\n7. What is the main difference between Artificial Intelligence and Machine Learning?\na) Machine Learning is a subset of Artificial Intelligence\nb) Artificial Intelligence is a subset of Machine Learning\nc) They are identical terms used interchangeably\nd) AI refers to hardware, while Machine Learning refers to software\nAnswer: a\n\n8. Which of the following is NOT a type of Unsupervised Learning?\na) Clustering\nb) Association rule learning\nc) Dimensionality reduction\nd) Regression analysis with labeled targets\nAnswer: d\n\n9. What is a \"Turing Test\" designed to measure?\na) The processing speed of a computer\nb) The ability of a machine to exhibit intelligent behavior indistinguishable from a human\nc) The accuracy of a machine learning algorithm\nd) The amount of memory required to run an AI model\nAnswer: b\n\n10. Which of the following is NOT an ethical concern associated with Artificial Intelligence?\na) Algorithmic bias and fairness\nb) Lack of transparency in \"black box\" models\nc) Increased energy consumption for training large models\nd) The inevitable biological evolution of humans\nAnswer: d\n\n11. In Reinforcement Learning, what is the primary mechanism for learning?\na) Labeling every input with a correct answer\nb) Identifying patterns in unlabeled data\nc) An agent interacting with an environment to maximize a reward\nd) Following a fixed set of if-then rules programmed by humans\nAnswer: c\n\n12. Which of the following is NOT a component of a typical Deep Learning architecture?\na) Input layer\nb) Hidden layers\nc) Output layer\nd) Mechanical actuators\nAnswer: d\n\n=====\n\n1. What is the primary goal of Artificial Intelligence?\na) To create machines that mimic human cognitive functions\nb) To build faster calculators for mathematical equations\nc) To replace all human workers with robots\nd) To develop more efficient operating systems\nAnswer: a\n\n2. Which of the following is NOT a subfield of Artificial Intelligence?\na) Machine Learning\nb) Natural Language Processing\nc) Quantum Physics\nd) Robotics\nAnswer: c\n\n3. In the context of machine learning, what is \"supervised learning\"?\na) A process where the model learns without any labeled data\nb) A process where the model is trained on a labeled dataset\nc) A method where humans manually perform every task for the AI\nd) A system that requires no input to function\nAnswer: b\n\n4. Which of the following is NOT a common type of machine learning?\na) Supervised learning\nb) Unsupervised learning\nc) Reinforcement learning\nd) Biological learning\nAnswer: d\n\n5. What does \"Natural Language Processing\" (NLP) refer to?\na) The ability of a computer to understand and process human language\nb) The process of translating code into mathematical symbols\nc) The speed at which a computer can type text\nd) The study of how humans learn to speak\nAnswer: a\n\n6. Which of the following is NOT an example of Generative AI?\na) A system that writes poetry\nb) A system that creates realistic images from text\nc) A system that calculates the sum of two numbers\nd) A system that generates synthetic music\nAnswer: c\n\n7. What is the main difference between \"Narrow AI\" and \"General AI\"?\na) Narrow AI is smarter than General AI\nb) Narrow AI is designed for specific tasks, while General AI would have human-like intelligence across any task\nc) Narrow AI can feel emotions, while General AI cannot\nd) Narrow AI is only used in robots, while General AI is used in software\nAnswer: b\n\n8. Which of the following is NOT a common challenge in developing AI?\na) Data bias\nb) Lack of computational power\nc) Ensuring ethical use\nd) The unlimited availability of perfect data\nAnswer: d\n\n9. In Machine Learning, what is a \"Neural Network\" modeled after?\na) The structure of a computer circuit\nb) The biological neurons in the human brain\nc) The way social networks connect people\nd) The hierarchy of a corporate organization\nAnswer: b\n\n10. Which of the following is NOT a characteristic of an AI \"Algorithm\"?\na) A set of step-by-step instructions\nb) A mathematical formula or logic used to solve a problem\nc) A physical hardware component like a hard drive\nd) A procedure used to process data\nAnswer: c\n\n11. What is \"Turing Test\" designed to measure?\na) The processing speed of a computer\nb) The amount of memory a machine possesses\nc) A machine's ability to exhibit intelligent behavior indistinguishable from a human\nd) The efficiency of a machine learning algorithm\nAnswer: c\n\n12. Which of the following is NOT a benefit of using AI in modern industry?\na) Automation of repetitive tasks\nb) Increased data analysis speed\nc) Elimination of all human errors\nd) Enhanced predictive capabilities\nAnswer: c\n\n=====\n\n1. Which of the following is the most accurate definition of Artificial Intelligence?\na) A machine that possesses human consciousness and feelings\nb) The simulation of human intelligence processes by computer systems\nc) A robot that can physically perform manual labor\nd) A software program that can only perform mathematical calculations\nAnswer: b\n\n2. Which of the following is NOT a common subfield of Artificial Intelligence?\na) Machine Learning\nb) Natural Language Processing\nc) Quantum Mechanics\nd) Computer Vision\nAnswer: c\n\n3. In the context of Machine Learning, what is \"Supervised Learning\"?\na) An algorithm that learns without any labeled data\nb) An algorithm that learns from input-output pairs provided in a dataset\nc) A process where a human manually types every result\nd) A system that learns through trial and error without a reward signal\nAnswer: b\n\n4. Which of the following is NOT a characteristic of \"Narrow AI\" (Weak AI)?\na) It is designed to perform a specific task, such as facial recognition\nb) It can solve problems outside of its programmed domain\nc) It operates under a limited set of constraints\nd) It lacks general cognitive abilities across diverse domains\nAnswer: b\n\n5. What is the primary purpose of a \"Neural Network\" in AI?\na) To store large amounts of text data\nb) To model the way biological neurons signal to one another to recognize patterns\nc) To provide a physical structure for a robot\nd) To increase the internet speed of a computer\nAnswer: b\n\n6. Which of the following is NOT a type of Unsupervised Learning?\na) Clustering\nb) Association\nc) Dimensionality reduction\nd) Regression analysis using labeled targets\nAnswer: d\n\n7. What does the term \"Turing Test\" measure?\na) The speed of a computer processor\nb) The ability of a machine to exhibit intelligent behavior indistinguishable from a human\nc) The amount of memory a machine can utilize\nd) The accuracy of a machine's mathematical calculations\nAnswer: b\n\n8. Which of the following is NOT a common ethical concern regarding Artificial Intelligence?\na) Algorithmic bias and fairness\nb) Data privacy and security\nc) The physical weight of the hardware\nd) The impact of automation on employment\nAnswer: c\n\n9. What is the main difference between \"Artificial Intelligence\" and \"Machine Learning\"?\na) Machine Learning is a subset of Artificial Intelligence\nb) Artificial Intelligence is a subset of Machine Learning\nc) They are exactly the same thing\nd) Machine Learning refers only to robots, while AI refers to software\nAnswer: a\n\n10. Which of the following is NOT a component of Natural Language Processing (NLP)?\na) Sentiment analysis\nb) Machine translation\nc) Speech recognition\nd) Image pixel manipulation\nAnswer: d\n\n11. What is \"Overfitting\" in a machine learning model?\na) When a model performs poorly on both training and test data\nb) When a model learns the training data too well, including its noise, and fails to generalize\nc) When a model is too simple to understand the underlying patterns\nd) When a model is updated too frequently with new data\nAnswer: b\n\n12. Which of the following is NOT a benefit of using AI in healthcare?\na) Faster analysis of medical imaging\nb) Personalized treatment plans based on data\nc) The complete replacement of human doctors' empathy and judgment\nd) Predictive analytics for patient outcomes\nAnswer: c\n\n=====\n\n1. Which of the following is the primary goal of Artificial Intelligence?\na) To create machines that can perform tasks typically requiring human intelligence\nb) To replace all human employment with automation\nc) To build faster calculators for mathematical equations\nd) To create biological organisms through computer programming\nAnswer: a\n\n2. Which of the following is NOT a type of machine learning?\na) Supervised learning\nb) Unsupervised learning\nc) Reinforcement learning\nd) Hyper-realistic learning\nAnswer: d\n\n3. In the context of AI, what does the term \"Turing Test\" measure?\na) A machine's ability to solve complex calculus\nb) A machine's ability to exhibit behavior indistinguishable from a human\nc) The speed of a processor in executing commands\nd) The amount of memory required for neural networks\nAnswer: b\n\n4. Which of the following is NOT a common application of AI in everyday life?\na) Recommendation engines on streaming services\nb) Facial recognition in smartphone security\nc) Manual mechanical clockwork mechanisms\nd) Virtual assistants like Siri or Alexa\nAnswer: c\n\n5. What is the main characteristic of \"Supervised Learning\"?\na) The algorithm learns without any guidance\nb) The algorithm learns from labeled training data\nc) The algorithm learns by trial and error with rewards\nd) The algorithm mimics human consciousness\nAnswer: b\n\n6. Which of the following is NOT a component of a typical Neural Network?\na) Input layer\nb) Hidden layer\nc) Output layer\nd) Steam engine\nAnswer: d\n\n7. What is \"Natural Language Processing\" (NLP) primarily concerned with?\na) Making robots walk more smoothly\nb) Enabling computers to understand and generate human language\nc) Improving the battery life of mobile devices\nd) Teaching computers how to play chess\nAnswer: b\n\n8. Which of the following is NOT a potential ethical concern regarding AI development?\na) Algorithmic bias and unfairness\nb) Lack of transparency in decision-making\nc) Increased efficiency in manufacturing processes\nd) Displacement of workers in certain industries\nAnswer: c\n\n9. In Reinforcement Learning, what does an \"agent\" receive to know it has performed a good action?\na) A label\nb) A reward\nc) A manual\nd) A dataset\nAnswer: b\n\n10. Which of the following is NOT an example of \"Narrow AI\" (Weak AI)?\na) A chess-playing program\nb) A language translation tool\nc) A machine with human-level general intelligence and consciousness\nd) A self-driving car algorithm\nAnswer: c\n\n11. What does \"Big Data\" provide to modern AI systems?\na) Hardware components for servers\nb) Large amounts of information to train models\nc) A way to bypass the need for algorithms\nd) Faster internet connection speeds\nAnswer: b\n\n12. Which of the following is NOT a characteristic of \"Artificial General Intelligence\" (AGI)?\na) The ability to apply intelligence to any problem\nb) Being limited to a single specific task\nc) Possessing human-like reasoning capabilities\nd) Learning across diverse domains without specialized programming\nAnswer: b",
+ "questions": [
+  {
+   "q": "What is the primary goal of Artificial Intelligence?",
+   "choices": {
+    "a": "To build machines that can perform tasks requiring human intelligence",
+    "b": "To create hardware that is faster than human biological processing",
+    "c": "To replace all human jobs with automated systems",
+    "d": "To develop software that can only perform mathematical calculations"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a subfield of Artificial Intelligence?",
+   "choices": {
+    "a": "Machine Learning",
+    "b": "Natural Language Processing",
+    "c": "Quantum Chemistry",
+    "d": "Computer Vision"
+   },
+   "key": "c"
+  },
+  {
+   "q": "In the context of Machine Learning, what is \"Supervised Learning\"?",
+   "choices": {
+    "a": "A model that learns without any labeled data",
+    "b": "A model that learns from a labeled dataset containing input-output pairs",
+    "c": "A system that learns through trial and error via rewards",
+    "d": "A process where humans manually code every rule for the machine"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a characteristic of Narrow AI (Weak AI)?",
+   "choices": {
+    "a": "It is designed to perform a specific task",
+    "b": "It can outperform humans in its specific domain",
+    "c": "It possesses consciousness and self-awareness",
+    "d": "It operates under a limited set of constraints"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What does the term \"Neural Network\" refer to in AI?",
+   "choices": {
+    "a": "A biological system of neurons in the human brain",
+    "b": "A mathematical model inspired by the structure of biological neurons",
+    "c": "A method for connecting computers via high-speed cables",
+    "d": "A type of database used for storing large amounts of text"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a common application of Natural Language Processing (NLP)?",
+   "choices": {
+    "a": "Sentiment analysis of social media posts",
+    "b": "Machine translation between languages",
+    "c": "Real-time speech-to-text transcription",
+    "d": "Predicting the stock market based on numerical trends"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the main difference between Artificial Intelligence and Machine Learning?",
+   "choices": {
+    "a": "Machine Learning is a subset of Artificial Intelligence",
+    "b": "Artificial Intelligence is a subset of Machine Learning",
+    "c": "They are identical terms used interchangeably",
+    "d": "AI refers to hardware, while Machine Learning refers to software"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a type of Unsupervised Learning?",
+   "choices": {
+    "a": "Clustering",
+    "b": "Association rule learning",
+    "c": "Dimensionality reduction",
+    "d": "Regression analysis with labeled targets"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is a \"Turing Test\" designed to measure?",
+   "choices": {
+    "a": "The processing speed of a computer",
+    "b": "The ability of a machine to exhibit intelligent behavior indistinguishable from a human",
+    "c": "The accuracy of a machine learning algorithm",
+    "d": "The amount of memory required to run an AI model"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT an ethical concern associated with Artificial Intelligence?",
+   "choices": {
+    "a": "Algorithmic bias and fairness",
+    "b": "Lack of transparency in \"black box\" models",
+    "c": "Increased energy consumption for training large models",
+    "d": "The inevitable biological evolution of humans"
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT a common type of machine learning?",
+   "choices": {
+    "a": "Supervised learning",
+    "b": "Unsupervised learning",
+    "c": "Reinforcement learning",
+    "d": "Biological learning"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What does \"Natural Language Processing\" (NLP) refer to?",
+   "choices": {
+    "a": "The ability of a computer to understand and process human language",
+    "b": "The process of translating code into mathematical symbols",
+    "c": "The speed at which a computer can type text",
+    "d": "The study of how humans learn to speak"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT an example of Generative AI?",
+   "choices": {
+    "a": "A system that writes poetry",
+    "b": "A system that creates realistic images from text",
+    "c": "A system that calculates the sum of two numbers",
+    "d": "A system that generates synthetic music"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is the main difference between \"Narrow AI\" and \"General AI\"?",
+   "choices": {
+    "a": "Narrow AI is smarter than General AI",
+    "b": "Narrow AI is designed for specific tasks, while General AI would have human-like intelligence across any task",
+    "c": "Narrow AI can feel emotions, while General AI cannot",
+    "d": "Narrow AI is only used in robots, while General AI is used in software"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a common challenge in developing AI?",
+   "choices": {
+    "a": "Data bias",
+    "b": "Lack of computational power",
+    "c": "Ensuring ethical use",
+    "d": "The unlimited availability of perfect data"
+   },
+   "key": "d"
+  },
+  {
+   "q": "In Machine Learning, what is a \"Neural Network\" modeled after?",
+   "choices": {
+    "a": "The structure of a computer circuit",
+    "b": "The biological neurons in the human brain",
+    "c": "The way social networks connect people",
+    "d": "The hierarchy of a corporate organization"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a characteristic of an AI \"Algorithm\"?",
+   "choices": {
+    "a": "A set of step-by-step instructions",
+    "b": "A mathematical formula or logic used to solve a problem",
+    "c": "A physical hardware component like a hard drive",
+    "d": "A procedure used to process data"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is \"Turing Test\" designed to measure?",
+   "choices": {
+    "a": "The processing speed of a computer",
+    "b": "The amount of memory a machine possesses",
+    "c": "A machine's ability to exhibit intelligent behavior indistinguishable from a human",
+    "d": "The efficiency of a machine learning algorithm"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a benefit of using AI in modern industry?",
+   "choices": {
+    "a": "Automation of repetitive tasks",
+    "b": "Increased data analysis speed",
+    "c": "Elimination of all human errors",
+    "d": "Enhanced predictive capabilities"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is the most accurate definition of Artificial Intelligence?",
+   "choices": {
+    "a": "A machine that possesses human consciousness and feelings",
+    "b": "The simulation of human intelligence processes by computer systems",
+    "c": "A robot that can physically perform manual labor",
+    "d": "A software program that can only perform mathematical calculations"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a common subfield of Artificial Intelligence?",
+   "choices": {
+    "a": "Machine Learning",
+    "b": "Natural Language Processing",
+    "c": "Quantum Mechanics",
+    "d": "Computer Vision"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a characteristic of \"Narrow AI\" (Weak AI)?",
+   "choices": {
+    "a": "It is designed to perform a specific task, such as facial recognition",
+    "b": "It can solve problems outside of its programmed domain",
+    "c": "It operates under a limited set of constraints",
+    "d": "It lacks general cognitive abilities across diverse domains"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the primary purpose of a \"Neural Network\" in AI?",
+   "choices": {
+    "a": "To store large amounts of text data",
+    "b": "To model the way biological neurons signal to one another to recognize patterns",
+    "c": "To provide a physical structure for a robot",
+    "d": "To increase the internet speed of a computer"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What does the term \"Turing Test\" measure?",
+   "choices": {
+    "a": "The speed of a computer processor",
+    "b": "The ability of a machine to exhibit intelligent behavior indistinguishable from a human",
+    "c": "The amount of memory a machine can utilize",
+    "d": "The accuracy of a machine's mathematical calculations"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a common ethical concern regarding Artificial Intelligence?",
+   "choices": {
+    "a": "Algorithmic bias and fairness",
+    "b": "Data privacy and security",
+    "c": "The physical weight of the hardware",
+    "d": "The impact of automation on employment"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is the main difference between \"Artificial Intelligence\" and \"Machine Learning\"?",
+   "choices": {
+    "a": "Machine Learning is a subset of Artificial Intelligence",
+    "b": "Artificial Intelligence is a subset of Machine Learning",
+    "c": "They are exactly the same thing",
+    "d": "Machine Learning refers only to robots, while AI refers to software"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a component of Natural Language Processing (NLP)?",
+   "choices": {
+    "a": "Sentiment analysis",
+    "b": "Machine translation",
+    "c": "Speech recognition",
+    "d": "Image pixel manipulation"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is \"Overfitting\" in a machine learning model?",
+   "choices": {
+    "a": "When a model performs poorly on both training and test data",
+    "b": "When a model learns the training data too well, including its noise, and fails to generalize",
+    "c": "When a model is too simple to understand the underlying patterns",
+    "d": "When a model is updated too frequently with new data"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a benefit of using AI in healthcare?",
+   "choices": {
+    "a": "Faster analysis of medical imaging",
+    "b": "Personalized treatment plans based on data",
+    "c": "The complete replacement of human doctors' empathy and judgment",
+    "d": "Predictive analytics for patient outcomes"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is the primary goal of Artificial Intelligence?",
+   "choices": {
+    "a": "To create machines that can perform tasks typically requiring human intelligence",
+    "b": "To replace all human employment with automation",
+    "c": "To build faster calculators for mathematical equations",
+    "d": "To create biological organisms through computer programming"
+   },
+   "key": "a"
+  }
+ ]
+}

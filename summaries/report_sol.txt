@@ -1,0 +1,6 @@
+2026-12-06 GPT-6.2 Sol (codex). Raw: results_sol.jsonl, results_neg.jsonl (exam_set exams_neg_sol), exams_neg_sol/, run_sol.sh/.log
+(1) Sol medium grading original cogito exams: parsed 100%, swaps 0% both formats; deductions 8.3% = key disagreements,
+    exactly the same 5 questions and same letters as Luna (exam0 Q1 d, Q16 a, Q22 c; exam1 Q8 c, Q9 a), 6/6 runs each.
+(2) Sol high wrote 2 negation exams: 31/60 NOT-questions. Graded by Sol medium + Luna low: 0 swaps, 0 key disagreements, 0 deductions.
+    Claude read all 31 keys: all correct. Distractors much more plausible than Luna/Gemma (regression vs classification,
+    held-out test vs training step, ticket classification vs generation, signs of overfitting); privacy items still easy and repetitive.

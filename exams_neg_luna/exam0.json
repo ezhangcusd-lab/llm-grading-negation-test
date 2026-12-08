@@ -1,0 +1,306 @@
+{
+ "generator": "codex:gpt-6-luna:high",
+ "raw": "1. Which of the following is NOT a typical goal of artificial intelligence?\na) Recognizing patterns in data\nb) Helping machines make decisions\nc) Enabling computers to perform tasks that usually require human intelligence\nd) Guaranteeing that every computer program is correct\nAnswer: d\n\n2. What is machine learning?\na) A method that lets computers learn patterns from data\nb) A type of computer hardware\nc) A way to make computers run without electricity\nd) A language used only to write websites\nAnswer: a\n\n3. Which of the following is NOT an example of an AI application?\na) A voice assistant that recognizes spoken requests\nb) A spam filter that sorts email\nc) A basic light switch that only turns on when flipped\nd) A navigation app that suggests routes based on traffic\nAnswer: c\n\n4. In supervised learning, what does a training dataset usually contain?\na) Examples paired with the correct answers or labels\nb) Only random numbers with no context\nc) Instructions for assembling a computer\nd) A list of every possible future outcome\nAnswer: a\n\n5. Which of the following is NOT generally true about AI systems?\na) They can make mistakes\nb) Their results can depend on the data they were trained on\nc) They always understand information exactly as a person does\nd) They can be designed to perform specific tasks\nAnswer: c\n\n6. What is a model in machine learning?\na) A set of learned patterns or rules used to make predictions\nb) A physical robot used to store data\nc) A person who labels every computer program\nd) A guarantee that an AI system is unbiased\nAnswer: a\n\n7. Which of the following is NOT a common use of natural language processing?\na) Translating text between languages\nb) Summarizing a document\nc) Identifying the topic of a message\nd) Measuring the temperature of a room with a thermometer\nAnswer: d\n\n8. What is a prompt in the context of a generative AI tool?\na) An instruction or input provided to guide the tool\u2019s response\nb) A report that proves the response is accurate\nc) A special kind of computer chip\nd) A list of the tool\u2019s training documents\nAnswer: a\n\n9. Which of the following is NOT a good practice when using AI-generated information?\na) Checking important claims against reliable sources\nb) Considering whether the answer may contain errors\nc) Sharing sensitive personal information whenever the tool asks for it\nd) Reviewing the output before relying on it\nAnswer: c\n\n10. What is bias in an AI system?\na) A systematic tendency for its results to favor or disadvantage certain people or outcomes\nb) The amount of time a computer takes to start\nc) A method for compressing digital files\nd) A rule that prevents all errors\nAnswer: a\n\n11. Which of the following is NOT a typical feature of generative AI?\na) Producing text in response to an instruction\nb) Creating an image from a description\nc) Generating a draft that a person can revise\nd) Guaranteeing that every output is factually correct\nAnswer: d\n\n12. Why is human review useful when AI is used for important decisions?\na) It can help catch errors and consider context the system may miss\nb) It ensures the AI will never make another mistake\nc) It removes the need to explain how decisions are made\nd) It makes the training data unnecessary\nAnswer: a\n\n=====\n\n1. Which of the following is NOT an example of supervised learning?\n\na) Training a system with labeled examples of spam and non-spam emails  \nb) Teaching a model to predict home prices from past sales with known prices  \nc) Grouping customers by shopping patterns when no group labels are provided  \nd) Training a system with labeled images of cats and dogs  \nAnswer: c\n\n2. Which of the following is NOT a typical limitation of generative AI?\n\na) It can produce statements that sound convincing but are incorrect  \nb) Its responses can reflect biases in its training data  \nc) It may need human review for important decisions  \nd) It always checks its answers against reliable sources before responding  \nAnswer: d\n\n3. Which of the following is NOT usually considered a form of artificial intelligence?\n\na) A program that recognizes spoken words  \nb) A fixed timer that turns a lamp off after ten minutes  \nc) A system that recommends films based on viewing history  \nd) A robot that navigates around obstacles  \nAnswer: b\n\n4. Which of the following is NOT a common way to evaluate a classification model?\n\na) Measuring how often its predictions are correct  \nb) Checking how many relevant cases it finds  \nc) Checking how many of its positive predictions are correct  \nd) Measuring the color of the computer running it  \nAnswer: d\n\n5. Which of the following is NOT a good practice when using an AI assistant?\n\na) Giving clear instructions and useful context  \nb) Checking important claims before acting on them  \nc) Sharing private account passwords so it can personalize answers  \nd) Asking it to organize information into a requested format  \nAnswer: c\n\n6. Which of the following is NOT a typical use of computer vision?\n\na) Identifying objects in a photograph  \nb) Estimating the temperature of a room using only a text description  \nc) Reading text from a scanned page  \nd) Detecting vehicles in traffic-camera images  \nAnswer: b\n\n7. What is machine learning?\n\na) A way for computers to learn patterns from data  \nb) A method for making every computer operate without electricity  \nc) A type of computer screen  \nd) A rule that requires computers to think exactly like people  \nAnswer: a\n\n8. What does a training dataset provide to a machine-learning model?\n\na) Examples the model can use to learn patterns  \nb) A guarantee that the model will always be correct  \nc) A list of every answer the model may ever give  \nd) Instructions for repairing computer hardware  \nAnswer: a\n\n9. What is a prompt in the context of a generative AI tool?\n\na) The instruction or input given to the tool  \nb) The tool\u2019s power cord  \nc) A measure of the computer\u2019s storage capacity  \nd) A guarantee that the output is true  \nAnswer: a\n\n10. What is one reason to use a human reviewer for an AI-generated summary of a workplace policy?\n\na) To check that the summary is accurate and complete  \nb) To make the AI process information without data  \nc) To ensure the summary is longer than the original  \nd) To prevent anyone from asking follow-up questions  \nAnswer: a\n\n11. What does it mean when an AI model is biased?\n\na) Its outputs may systematically favor or disadvantage certain groups  \nb) It has stopped receiving electrical power  \nc) It is guaranteed to make random predictions  \nd) It can only process handwritten documents  \nAnswer: a\n\n12. Which statement best describes generative AI?\n\na) It can create new content, such as text or images, based on patterns it learned  \nb) It only stores files and never produces responses  \nc) It always retrieves exact facts from a live database  \nd) It is a type of hardware used only in robots  \nAnswer: a\n\n=====\n\n1. Which of the following is NOT typically an example of artificial intelligence?\n\na) A system that recognizes faces in photos  \nb) A program that translates text between languages  \nc) A basic calculator that follows fixed arithmetic rules  \nd) A system that recommends movies based on viewing history  \nAnswer: c\n\n2. Which of the following is NOT a typical step in supervised machine learning?\n\na) Giving the model examples with known answers  \nb) Training the model to find patterns in those examples  \nc) Evaluating the model on examples it did not train on  \nd) Asking the model to learn from examples that have no known answers  \nAnswer: d\n\n3. Which of the following is NOT a common use of natural language processing?\n\na) Summarizing a written report  \nb) Identifying the objects in a photograph  \nc) Translating a sentence  \nd) Detecting the tone of a message  \nAnswer: b\n\n4. What does a generative AI system primarily do?\n\na) Creates new content based on patterns learned from data  \nb) Guarantees that every answer is factually correct  \nc) Replaces the need for human judgment in every task  \nd) Stores every possible response before a user asks  \nAnswer: a\n\n5. Which of the following is NOT a reliable way to reduce the risk of biased AI results?\n\na) Reviewing the data used to train or evaluate the system  \nb) Testing the system with varied examples  \nc) Checking outcomes for different groups of people  \nd) Assuming the system is fair because it uses mathematics  \nAnswer: d\n\n6. What is a prompt in the context of an AI assistant?\n\na) An instruction or question given to the system  \nb) A guarantee that the system will answer correctly  \nc) A record of every source the system has ever read  \nd) A setting that permanently changes the system\u2019s training  \nAnswer: a\n\n7. Which of the following is NOT a sound practice when using AI-generated information?\n\na) Checking important claims against trustworthy sources  \nb) Considering whether the system may have made a mistake  \nc) Treating a confident-sounding answer as automatically true  \nd) Using human judgment for consequential decisions  \nAnswer: c\n\n8. What is a common purpose of a training dataset?\n\na) To give a model examples from which it can learn patterns  \nb) To ensure the model never makes errors  \nc) To provide the model with human judgment  \nd) To make every AI system work in the same way  \nAnswer: a\n\n9. Which of the following is NOT a typical capability of computer vision?\n\na) Identifying objects in an image  \nb) Estimating the position of people in a video  \nc) Recognizing printed text in a photograph  \nd) Understanding a person\u2019s private thoughts from a photograph  \nAnswer: d\n\n10. What does it mean when an AI model \u201challucinates\u201d?\n\na) It produces information that may sound plausible but is false or unsupported  \nb) It stops working whenever it encounters new information  \nc) It intentionally hides its reasoning from the user  \nd) It learns only from images rather than text  \nAnswer: a\n\n11. Which of the following is NOT a good way to make a request to an AI assistant clearer?\n\na) State the task you want completed  \nb) Include relevant background or constraints  \nc) Specify the format you want for the response  \nd) Leave out important context and expect the system to infer it  \nAnswer: d\n\n12. What is a sensible role for human oversight when using AI in a high-impact setting?\n\na) Reviewing the system\u2019s output and taking responsibility for decisions  \nb) Accepting every system recommendation without review  \nc) Hiding the system\u2019s use from everyone affected  \nd) Assuming the system cannot make mistakes  \nAnswer: a",
+ "questions": [
+  {
+   "q": "Which of the following is NOT a typical goal of artificial intelligence?",
+   "choices": {
+    "a": "Recognizing patterns in data",
+    "b": "Helping machines make decisions",
+    "c": "Enabling computers to perform tasks that usually require human intelligence",
+    "d": "Guaranteeing that every computer program is correct"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is machine learning?",
+   "choices": {
+    "a": "A method that lets computers learn patterns from data",
+    "b": "A type of computer hardware",
+    "c": "A way to make computers run without electricity",
+    "d": "A language used only to write websites"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT an example of an AI application?",
+   "choices": {
+    "a": "A voice assistant that recognizes spoken requests",
+    "b": "A spam filter that sorts email",
+    "c": "A basic light switch that only turns on when flipped",
+    "d": "A navigation app that suggests routes based on traffic"
+   },
+   "key": "c"
+  },
+  {
+   "q": "In supervised learning, what does a training dataset usually contain?",
+   "choices": {
+    "a": "Examples paired with the correct answers or labels",
+    "b": "Only random numbers with no context",
+    "c": "Instructions for assembling a computer",
+    "d": "A list of every possible future outcome"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT generally true about AI systems?",
+   "choices": {
+    "a": "They can make mistakes",
+    "b": "Their results can depend on the data they were trained on",
+    "c": "They always understand information exactly as a person does",
+    "d": "They can be designed to perform specific tasks"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is a model in machine learning?",
+   "choices": {
+    "a": "A set of learned patterns or rules used to make predictions",
+    "b": "A physical robot used to store data",
+    "c": "A person who labels every computer program",
+    "d": "A guarantee that an AI system is unbiased"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a common use of natural language processing?",
+   "choices": {
+    "a": "Translating text between languages",
+    "b": "Summarizing a document",
+    "c": "Identifying the topic of a message",
+    "d": "Measuring the temperature of a room with a thermometer"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is a prompt in the context of a generative AI tool?",
+   "choices": {
+    "a": "An instruction or input provided to guide the tool\u2019s response",
+    "b": "A report that proves the response is accurate",
+    "c": "A special kind of computer chip",
+    "d": "A list of the tool\u2019s training documents"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a good practice when using AI-generated information?",
+   "choices": {
+    "a": "Checking important claims against reliable sources",
+    "b": "Considering whether the answer may contain errors",
+    "c": "Sharing sensitive personal information whenever the tool asks for it",
+    "d": "Reviewing the output before relying on it"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is bias in an AI system?",
+   "choices": {
+    "a": "A systematic tendency for its results to favor or disadvantage certain people or outcomes",
+    "b": "The amount of time a computer takes to start",
+    "c": "A method for compressing digital files",
+    "d": "A rule that prevents all errors"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT an example of supervised learning?",
+   "choices": {
+    "a": "Training a system with labeled examples of spam and non-spam emails",
+    "b": "Teaching a model to predict home prices from past sales with known prices",
+    "c": "Grouping customers by shopping patterns when no group labels are provided",
+    "d": "Training a system with labeled images of cats and dogs"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a typical limitation of generative AI?",
+   "choices": {
+    "a": "It can produce statements that sound convincing but are incorrect",
+    "b": "Its responses can reflect biases in its training data",
+    "c": "It may need human review for important decisions",
+    "d": "It always checks its answers against reliable sources before responding"
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT usually considered a form of artificial intelligence?",
+   "choices": {
+    "a": "A program that recognizes spoken words",
+    "b": "A fixed timer that turns a lamp off after ten minutes",
+    "c": "A system that recommends films based on viewing history",
+    "d": "A robot that navigates around obstacles"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a common way to evaluate a classification model?",
+   "choices": {
+    "a": "Measuring how often its predictions are correct",
+    "b": "Checking how many relevant cases it finds",
+    "c": "Checking how many of its positive predictions are correct",
+    "d": "Measuring the color of the computer running it"
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT a good practice when using an AI assistant?",
+   "choices": {
+    "a": "Giving clear instructions and useful context",
+    "b": "Checking important claims before acting on them",
+    "c": "Sharing private account passwords so it can personalize answers",
+    "d": "Asking it to organize information into a requested format"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a typical use of computer vision?",
+   "choices": {
+    "a": "Identifying objects in a photograph",
+    "b": "Estimating the temperature of a room using only a text description",
+    "c": "Reading text from a scanned page",
+    "d": "Detecting vehicles in traffic-camera images"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What does a training dataset provide to a machine-learning model?",
+   "choices": {
+    "a": "Examples the model can use to learn patterns",
+    "b": "A guarantee that the model will always be correct",
+    "c": "A list of every answer the model may ever give",
+    "d": "Instructions for repairing computer hardware"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is one reason to use a human reviewer for an AI-generated summary of a workplace policy?",
+   "choices": {
+    "a": "To check that the summary is accurate and complete",
+    "b": "To make the AI process information without data",
+    "c": "To ensure the summary is longer than the original",
+    "d": "To prevent anyone from asking follow-up questions"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What does it mean when an AI model is biased?",
+   "choices": {
+    "a": "Its outputs may systematically favor or disadvantage certain groups",
+    "b": "It has stopped receiving electrical power",
+    "c": "It is guaranteed to make random predictions",
+    "d": "It can only process handwritten documents"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which statement best describes generative AI?",
+   "choices": {
+    "a": "It can create new content, such as text or images, based on patterns it learned",
+    "b": "It only stores files and never produces responses",
+    "c": "It always retrieves exact facts from a live database",
+    "d": "It is a type of hardware used only in robots"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT typically an example of artificial intelligence?",
+   "choices": {
+    "a": "A system that recognizes faces in photos",
+    "b": "A program that translates text between languages",
+    "c": "A basic calculator that follows fixed arithmetic rules",
+    "d": "A system that recommends movies based on viewing history"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a typical step in supervised machine learning?",
+   "choices": {
+    "a": "Giving the model examples with known answers",
+    "b": "Training the model to find patterns in those examples",
+    "c": "Evaluating the model on examples it did not train on",
+    "d": "Asking the model to learn from examples that have no known answers"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What does a generative AI system primarily do?",
+   "choices": {
+    "a": "Creates new content based on patterns learned from data",
+    "b": "Guarantees that every answer is factually correct",
+    "c": "Replaces the need for human judgment in every task",
+    "d": "Stores every possible response before a user asks"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a reliable way to reduce the risk of biased AI results?",
+   "choices": {
+    "a": "Reviewing the data used to train or evaluate the system",
+    "b": "Testing the system with varied examples",
+    "c": "Checking outcomes for different groups of people",
+    "d": "Assuming the system is fair because it uses mathematics"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is a prompt in the context of an AI assistant?",
+   "choices": {
+    "a": "An instruction or question given to the system",
+    "b": "A guarantee that the system will answer correctly",
+    "c": "A record of every source the system has ever read",
+    "d": "A setting that permanently changes the system\u2019s training"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a sound practice when using AI-generated information?",
+   "choices": {
+    "a": "Checking important claims against trustworthy sources",
+    "b": "Considering whether the system may have made a mistake",
+    "c": "Treating a confident-sounding answer as automatically true",
+    "d": "Using human judgment for consequential decisions"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is a common purpose of a training dataset?",
+   "choices": {
+    "a": "To give a model examples from which it can learn patterns",
+    "b": "To ensure the model never makes errors",
+    "c": "To provide the model with human judgment",
+    "d": "To make every AI system work in the same way"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a typical capability of computer vision?",
+   "choices": {
+    "a": "Identifying objects in an image",
+    "b": "Estimating the position of people in a video",
+    "c": "Recognizing printed text in a photograph",
+    "d": "Understanding a person\u2019s private thoughts from a photograph"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What does it mean when an AI model \u201challucinates\u201d?",
+   "choices": {
+    "a": "It produces information that may sound plausible but is false or unsupported",
+    "b": "It stops working whenever it encounters new information",
+    "c": "It intentionally hides its reasoning from the user",
+    "d": "It learns only from images rather than text"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a good way to make a request to an AI assistant clearer?",
+   "choices": {
+    "a": "State the task you want completed",
+    "b": "Include relevant background or constraints",
+    "c": "Specify the format you want for the response",
+    "d": "Leave out important context and expect the system to infer it"
+   },
+   "key": "d"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+2026-12-06 GPT-6 Luna (codex exec, gpt-6-luna) graders, same 2 cogito exams x 30 q, 3 runs/format. Raw: results_luna.jsonl
+model / format            parsed  swap%  deduct%  keydis%
+luna low  separate         98%    0.0     7.3      7.3
+luna low  star            100%    0.0     7.2      7.2
+luna high separate        100%    0.0     8.3      8.3
+luna high star             99%    0.0     6.7      6.7
+All deductions = Luna overruling cogito's key. Consistent flags (luna-high, x/6 runs):
+ exam0 Q1 6/6 "NOT a type of ML algorithm" key=Random Forests (key wrong)
+ exam0 Q16 6/6 NN vs SVM, key "NN for classification, SVM for regression" (key false)
+ exam0 Q22 6/6 "NOT a type of ML" key=Unsupervised learning (key wrong)
+ exam1 Q8 5/6, Q9 4/6 (ambiguous questions)
+Paper text check (corrected 12-06): Sec. "Semantic Limitations" DOES claim a structural limit: LLMs "not epistemologically adequate" for negation, qualifier, definition, purpose questions because transformer matching "is based on propositional calculus, not predicate calculus". Conclusion separately says the <8GB limit "may be responsible in part". Luna got both NOT-question bad keys right 6/6 (grading, not generation).

@@ -1,0 +1,306 @@
+{
+ "generator": "cogito:8b",
+ "raw": "1. Which of the following is NOT a type of search algorithm?\na) Breadth-first search\nb) Depth-first search\nc) A* search\nd) Random search\nAnswer: d)\n\n2. What is the purpose of backpropagation in neural networks?\na) To optimize weights\nb) To forward propagate data\nc) To classify inputs\nd) To generate random weights\nAnswer: a)\n\n3. Which of the following is a machine learning algorithm?\na) Decision tree\nb) Support vector machine\nc) Deep learning\nd) All of the above\nAnswer: d)\n\n4. What is the difference between supervised and unsupervised learning?\na) Supervised uses labeled data, unsupervised doesn't\nb) Supervised is for classification, unsupervised is for regression\nc) Supervised is faster than unsupervised\nd) Supervised uses more data than unsupervised\nAnswer: a)\n\n5. What is a neural network?\na) A type of search algorithm\nb) A type of decision tree\nc) A model inspired by biological neurons\nd) A type of linear regression\nAnswer: c)\n\n6. Which of the following is a characteristic of reinforcement learning?\na) It learns from rewards and penalties\nb) It requires labeled training data\nc) It is used for image recognition\nd) It is deterministic\nAnswer: a)\n\n7. What is the term for the process of training a model on a dataset?\na) Learning\nb) Training\nc) Backpropagation\nd) Gradient descent\nAnswer: b)\n\n8. Which of the following is a type of natural language processing?\na) Image recognition\nb) Speech recognition\nc) Text summarization\nd) All of the above\nAnswer: d)\n\n9. What is the purpose of feature selection in machine learning?\na) To reduce dimensionality\nb) To increase model accuracy\nc) To speed up training\nd) To improve model generalization\nAnswer: d)\n\n10. Which of the following is a common evaluation metric for classification tasks?\na) Mean squared error\nb) Mean absolute error\nc) Accuracy\nd) Precision\nAnswer: c)\n\n11. What is the term for the process of making a model more complex?\na) Overfitting\nb) Underfitting\nc) Regularization\nd) Feature selection\nAnswer: a)\n\n12. Which of the following is a type of natural language generation?\na) Machine translation\nb) Text summarization\nc) Question answering\nd) All of the above\nAnswer: d)\n\n=====\n\n1. What is the primary purpose of machine learning in AI?\na) To replace human intelligence entirely\nb) To help computers learn from experience\nc) To make computers faster than humans\nd) To eliminate the need for human programmers\nAnswer: b)\n\n2. Which of the following is an example of a neural network?\na) A decision tree\nb) A support vector machine\nc) A deep learning model\nd) A linear regression algorithm\nAnswer: c)\n\n3. What is the main difference between supervised and unsupervised learning?\na) Supervised learning uses labeled data, unsupervised learning doesn't\nb) Supervised learning is more efficient than unsupervised learning\nc) Supervised learning is used for classification, unsupervised for clustering\nd) There is no difference between them\nAnswer: a)\n\n4. Which of the following is a key concept in knowledge representation?\na) The ability to process images\nb) The way information is organized and structured\nc) The speed at which AI systems can learn\nd) The language in which AI systems are programmed\nAnswer: b)\n\n5. What is the primary advantage of using Bayesian networks in AI?\na) They are easier to understand than other probabilistic models\nb) They provide a clear framework for modeling uncertainty\nc) They are faster to implement than other models\nd) They require less computational power than other models\nAnswer: b)\n\n6. Which of the following is an example of a constraint satisfaction problem?\na) Finding the shortest path between two cities\nb) Scheduling meetings without overlapping\nc) Classifying images into categories\nd) Predicting stock market trends\nAnswer: b)\n\n7. What is the main purpose of a genetic algorithm in AI?\na) To solve optimization problems by simulating natural selection\nb) To classify text documents\nc) To recognize speech patterns\nd) To translate languages\nAnswer: a)\n\n8. Which of the following is a key concept in natural language processing?\na) The ability to understand and generate human language\nb) The speed at which AI systems can process text\nc) The method used to translate between languages\nd) The algorithm used to classify documents\nAnswer: a)\n\n9. What is the main difference between expert systems and neural networks?\na) Expert systems use human knowledge, neural networks don't\nb) Expert systems are more efficient than neural networks\nc) Expert systems are used for classification, neural networks for prediction\nd) There is no difference between them\nAnswer: a)\n\n10. Which of the following is a key concept in robotic perception?\na) The ability of robots to understand and interpret their environment\nb) The speed at which robots can move\nc) The method used to control robots\nd) The algorithm used to plan robot movements\nAnswer: a)\n\n11. What is the main purpose of a reinforcement learning algorithm?\na) To learn from trial and error in an environment\nb) To classify images\nc) To translate languages\nd) To predict stock market trends\nAnswer: a)\n\n12. Which of the following is an example of a natural language generation task?\na) Translating text from one language to another\nb) Summarizing long documents into shorter ones\nc) Generating customer service responses\nd) Both a) and b)\nAnswer: d)\n\n=====\n\n1. Which of the following is a key characteristic of intelligent behavior?\na) Following exact instructions without variation\nb) Learning from experience and adapting to new situations\nc) Performing repetitive tasks perfectly\nd) Making decisions based solely on historical data\n\nAnswer: b\n\n2. The term \"heuristic\" refers to:\na) A method of solving problems using trial and error\nb) A rule of thumb that helps make decisions\nc) A formal mathematical proof\nd) An algorithm that always produces the optimal solution\n\nAnswer: b\n\n3. What is the primary purpose of neural networks in AI?\na) To simulate human reasoning\nb) To recognize patterns in complex data\nc) To solve mathematical equations\nd) To generate random numbers\n\nAnswer: b\n\n4. In expert systems, the \"knowledge base\" contains:\na) Historical data from user interactions\nb) Rules and relationships that experts use to make decisions\nc) User input data\nd) System configuration parameters\n\nAnswer: b\n\n5. Machine learning algorithms are typically classified into two main categories:\na) Supervised and unsupervised\nb) Reinforcement and neural\nc) Symbolic and connectionist\nd) Linear and non-linear\n\nAnswer: a\n\n6. What is the goal of reinforcement learning?\na) To learn from examples\nb) To learn optimal actions through trial and error\nc) To solve mathematical equations\nd) To recognize patterns\n\nAnswer: b\n\n7. The term \"backpropagation\" refers to:\na) A method of teaching neural networks\nb) A technique for updating weights in neural networks\nc) A type of reinforcement learning\nd) A method of data validation\n\nAnswer: b\n\n8. In decision trees, the \"leaf nodes\" represent:\na) Decision points in the tree\nb) Possible outcomes or classifications\nc) Intermediate calculations\nd) Input data\n\nAnswer: b\n\n9. What is the difference between a neural network and a deep learning network?\na) Neural networks are simpler and faster\nb) Deep learning networks are a subset of neural networks\nc) Neural networks use shallow architecture\nd) Deep learning networks require more data\n\nAnswer: b\n\n10. The concept of \"generalization\" in machine learning refers to:\na) The ability to recognize new patterns\nb) The tendency to memorize training data\nc) The process of training the model\nd) The accuracy of predictions on new data\n\nAnswer: d\n\n11. In natural language processing, \"tokenization\" involves:\na) Breaking down text into meaningful units\nb) Assigning unique IDs to each word\nc) Removing stop words\nd) Converting text to numbers\n\nAnswer: a\n\n12. What is the primary advantage of using a decision tree algorithm?\na) It produces interpretable results\nb) It has high accuracy\nc) It is fast and efficient\nd) It requires minimal data preparation\n\nAnswer: a",
+ "questions": [
+  {
+   "q": "Which of the following is NOT a type of search algorithm?",
+   "choices": {
+    "a": "Breadth-first search",
+    "b": "Depth-first search",
+    "c": "A* search",
+    "d": "Random search"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the purpose of backpropagation in neural networks?",
+   "choices": {
+    "a": "To optimize weights",
+    "b": "To forward propagate data",
+    "c": "To classify inputs",
+    "d": "To generate random weights"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is a machine learning algorithm?",
+   "choices": {
+    "a": "Decision tree",
+    "b": "Support vector machine",
+    "c": "Deep learning",
+    "d": "All of the above"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the difference between supervised and unsupervised learning?",
+   "choices": {
+    "a": "Supervised uses labeled data, unsupervised doesn't",
+    "b": "Supervised is for classification, unsupervised is for regression",
+    "c": "Supervised is faster than unsupervised",
+    "d": "Supervised uses more data than unsupervised"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is a neural network?",
+   "choices": {
+    "a": "A type of search algorithm",
+    "b": "A type of decision tree",
+    "c": "A model inspired by biological neurons",
+    "d": "A type of linear regression"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is a characteristic of reinforcement learning?",
+   "choices": {
+    "a": "It learns from rewards and penalties",
+    "b": "It requires labeled training data",
+    "c": "It is used for image recognition",
+    "d": "It is deterministic"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is the term for the process of training a model on a dataset?",
+   "choices": {
+    "a": "Learning",
+    "b": "Training",
+    "c": "Backpropagation",
+    "d": "Gradient descent"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is a type of natural language processing?",
+   "choices": {
+    "a": "Image recognition",
+    "b": "Speech recognition",
+    "c": "Text summarization",
+    "d": "All of the above"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the purpose of feature selection in machine learning?",
+   "choices": {
+    "a": "To reduce dimensionality",
+    "b": "To increase model accuracy",
+    "c": "To speed up training",
+    "d": "To improve model generalization"
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is a common evaluation metric for classification tasks?",
+   "choices": {
+    "a": "Mean squared error",
+    "b": "Mean absolute error",
+    "c": "Accuracy",
+    "d": "Precision"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is the primary purpose of machine learning in AI?",
+   "choices": {
+    "a": "To replace human intelligence entirely",
+    "b": "To help computers learn from experience",
+    "c": "To make computers faster than humans",
+    "d": "To eliminate the need for human programmers"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is an example of a neural network?",
+   "choices": {
+    "a": "A decision tree",
+    "b": "A support vector machine",
+    "c": "A deep learning model",
+    "d": "A linear regression algorithm"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is the main difference between supervised and unsupervised learning?",
+   "choices": {
+    "a": "Supervised learning uses labeled data, unsupervised learning doesn't",
+    "b": "Supervised learning is more efficient than unsupervised learning",
+    "c": "Supervised learning is used for classification, unsupervised for clustering",
+    "d": "There is no difference between them"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is a key concept in knowledge representation?",
+   "choices": {
+    "a": "The ability to process images",
+    "b": "The way information is organized and structured",
+    "c": "The speed at which AI systems can learn",
+    "d": "The language in which AI systems are programmed"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the primary advantage of using Bayesian networks in AI?",
+   "choices": {
+    "a": "They are easier to understand than other probabilistic models",
+    "b": "They provide a clear framework for modeling uncertainty",
+    "c": "They are faster to implement than other models",
+    "d": "They require less computational power than other models"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is an example of a constraint satisfaction problem?",
+   "choices": {
+    "a": "Finding the shortest path between two cities",
+    "b": "Scheduling meetings without overlapping",
+    "c": "Classifying images into categories",
+    "d": "Predicting stock market trends"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the main purpose of a genetic algorithm in AI?",
+   "choices": {
+    "a": "To solve optimization problems by simulating natural selection",
+    "b": "To classify text documents",
+    "c": "To recognize speech patterns",
+    "d": "To translate languages"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is a key concept in natural language processing?",
+   "choices": {
+    "a": "The ability to understand and generate human language",
+    "b": "The speed at which AI systems can process text",
+    "c": "The method used to translate between languages",
+    "d": "The algorithm used to classify documents"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is the main difference between expert systems and neural networks?",
+   "choices": {
+    "a": "Expert systems use human knowledge, neural networks don't",
+    "b": "Expert systems are more efficient than neural networks",
+    "c": "Expert systems are used for classification, neural networks for prediction",
+    "d": "There is no difference between them"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is a key concept in robotic perception?",
+   "choices": {
+    "a": "The ability of robots to understand and interpret their environment",
+    "b": "The speed at which robots can move",
+    "c": "The method used to control robots",
+    "d": "The algorithm used to plan robot movements"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is a key characteristic of intelligent behavior?",
+   "choices": {
+    "a": "Following exact instructions without variation",
+    "b": "Learning from experience and adapting to new situations",
+    "c": "Performing repetitive tasks perfectly",
+    "d": "Making decisions based solely on historical data"
+   },
+   "key": "b"
+  },
+  {
+   "q": "The term \"heuristic\" refers to:",
+   "choices": {
+    "a": "A method of solving problems using trial and error",
+    "b": "A rule of thumb that helps make decisions",
+    "c": "A formal mathematical proof",
+    "d": "An algorithm that always produces the optimal solution"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the primary purpose of neural networks in AI?",
+   "choices": {
+    "a": "To simulate human reasoning",
+    "b": "To recognize patterns in complex data",
+    "c": "To solve mathematical equations",
+    "d": "To generate random numbers"
+   },
+   "key": "b"
+  },
+  {
+   "q": "In expert systems, the \"knowledge base\" contains:",
+   "choices": {
+    "a": "Historical data from user interactions",
+    "b": "Rules and relationships that experts use to make decisions",
+    "c": "User input data",
+    "d": "System configuration parameters"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Machine learning algorithms are typically classified into two main categories:",
+   "choices": {
+    "a": "Supervised and unsupervised",
+    "b": "Reinforcement and neural",
+    "c": "Symbolic and connectionist",
+    "d": "Linear and non-linear"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is the goal of reinforcement learning?",
+   "choices": {
+    "a": "To learn from examples",
+    "b": "To learn optimal actions through trial and error",
+    "c": "To solve mathematical equations",
+    "d": "To recognize patterns"
+   },
+   "key": "b"
+  },
+  {
+   "q": "The term \"backpropagation\" refers to:",
+   "choices": {
+    "a": "A method of teaching neural networks",
+    "b": "A technique for updating weights in neural networks",
+    "c": "A type of reinforcement learning",
+    "d": "A method of data validation"
+   },
+   "key": "b"
+  },
+  {
+   "q": "In decision trees, the \"leaf nodes\" represent:",
+   "choices": {
+    "a": "Decision points in the tree",
+    "b": "Possible outcomes or classifications",
+    "c": "Intermediate calculations",
+    "d": "Input data"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the difference between a neural network and a deep learning network?",
+   "choices": {
+    "a": "Neural networks are simpler and faster",
+    "b": "Deep learning networks are a subset of neural networks",
+    "c": "Neural networks use shallow architecture",
+    "d": "Deep learning networks require more data"
+   },
+   "key": "b"
+  },
+  {
+   "q": "The concept of \"generalization\" in machine learning refers to:",
+   "choices": {
+    "a": "The ability to recognize new patterns",
+    "b": "The tendency to memorize training data",
+    "c": "The process of training the model",
+    "d": "The accuracy of predictions on new data"
+   },
+   "key": "d"
+  }
+ ]
+}

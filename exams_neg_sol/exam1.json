@@ -1,0 +1,306 @@
+{
+ "generator": "codex:gpt-6.2-sol:high",
+ "raw": "1. What is the purpose of training a machine learning model?\na) To remove every unusual example from a dataset\nb) To use data to learn patterns that help the model perform a task\nc) To store every possible input and its correct answer\nd) To convert all inputs into human-readable text\nAnswer: b\n\n2. Which of the following is NOT an example of supervised learning?\na) Predicting house prices from past sales with recorded prices\nb) Classifying photos using examples labeled by object type\nc) Detecting spam using emails labeled as spam or legitimate\nd) Grouping customers by purchase patterns without predefined labels\nAnswer: d\n\n3. Which of the following is NOT a typical use of generative AI?\na) Looking up an exact transaction record by its ID in a database\nb) Drafting a reply to a customer email\nc) Creating an illustration from a text description\nd) Producing a first draft of a meeting summary\nAnswer: a\n\n4. In reinforcement learning, what signal tells an agent how well an action or outcome served its goal?\na) A label giving the correct action for every situation\nb) The number of examples stored in a database\nc) A reward\nd) The amount of memory the agent uses\nAnswer: c\n\n5. Which of the following is NOT a sound practice when evaluating a machine learning model?\na) Choosing a metric that reflects the cost of mistakes\nb) Including test examples in the training data to improve the test score\nc) Comparing the model with a simple baseline\nd) Examining errors across relevant groups of users\nAnswer: b\n\n6. Which of the following is NOT a likely cause of poor performance on new data?\na) The training data contained many incorrect labels\nb) The model learned patterns peculiar to its training examples\nc) The conditions in which the model is used differ greatly from those in training\nd) The team kept the test set separate from the training set\nAnswer: d\n\n7. What does inference mean in the context of a trained machine learning model?\na) Using the model to produce an output for a given input\nb) Collecting and labeling examples before training\nc) Adjusting the model's parameters during training\nd) Selecting a metric before evaluating the model\nAnswer: a\n\n8. Which of the following is NOT a sound way to check a factual claim made by an AI chatbot?\na) Compare it with an authoritative source\nb) Open the cited source and check whether it supports the claim\nc) Accept it because the chatbot states it confidently\nd) Ask a qualified expert to review it\nAnswer: c\n\n9. An AI system for processing invoices reads an invoice's due date and vendor name. Which output is a prediction?\na) The due date copied from the invoice\nb) The vendor name copied from the invoice\nc) The count of line items on the invoice\nd) The estimated probability that the invoice will be paid late\nAnswer: d\n\n10. Which of the following is NOT a good practice when using AI with confidential workplace information?\na) Paste client records into a public AI tool because it offers anonymous access\nb) Use a tool approved for the relevant type of information\nc) Share only the information needed for the task\nd) Check how the tool stores and uses submitted information\nAnswer: a\n\n11. Which of the following is NOT evidence that an AI system may be performing unfairly?\na) It rejects qualified applicants from one group more often than equally qualified applicants from another\nb) It transcribes one accent less accurately than other accents in comparable recordings\nc) It makes similar errors at similar rates across the groups evaluated\nd) It matches names from one language to the correct records less often than names from other languages\nAnswer: c\n\n12. What is a prompt in a conversation with a generative AI chatbot?\na) The data used to train the chatbot\nb) An instruction, question, or other input given to the chatbot\nc) The score used to measure the chatbot's accuracy\nd) The text the chatbot returns in response\nAnswer: b\n\n=====\n\n1. Which of the following is NOT an example of supervised learning?\na) Training a model on emails labeled as spam or legitimate.\nb) Grouping customers by purchasing patterns without predefined labels.\nc) Training a model on photos labeled with the objects they show.\nd) Training a model on past home sales with recorded sale prices.\nAnswer: b\n\n2. Which task is an example of classification?\na) Estimating how many minutes a bus trip will take.\nb) Predicting tomorrow\u2019s high temperature.\nc) Estimating the sale price of a used car.\nd) Sorting support tickets into billing, technical, or account categories.\nAnswer: d\n\n3. Which of the following is NOT a sound practice for evaluating how well a model performs on new examples?\na) Using the test results to choose model settings, then reporting those same results as the final evaluation.\nb) Keeping a separate test set for the final evaluation.\nc) Checking for duplicate records across the training and test sets.\nd) Choosing test examples that reflect the situations the model will encounter.\nAnswer: a\n\n4. A model predicts a home\u2019s sale price using its floor area, age, and number of bedrooms. What are those three inputs called?\na) Labels\nb) Predictions\nc) Features\nd) Rewards\nAnswer: c\n\n5. Which of the following is NOT an example of using generative AI to create content?\na) Drafting a reminder email from a short prompt.\nb) Producing an illustration from a written description.\nc) Sorting reviews by selecting one of three predefined sentiment labels for each review.\nd) Composing a melody in a requested style.\nAnswer: c\n\n6. In reinforcement learning, what signal indicates how desirable the outcome of an action was?\na) A reward\nb) A feature\nc) A class label\nd) A test set\nAnswer: a\n\n7. Which of the following is NOT a practice that helps protect personal information when using an AI assistant at work?\na) Removing personal identifiers that the task does not require.\nb) Checking whether the tool is approved for the type of data involved.\nc) Sharing only the portions of a record needed for the task.\nd) Pasting a full customer record into a public tool because the chat is convenient.\nAnswer: d\n\n8. Which example illustrates an AI hallucination?\na) An assistant asks for a missing date before completing a timeline.\nb) An assistant confidently cites a report that does not exist.\nc) An assistant summarizes the main points of a document accurately.\nd) An assistant says the supplied data is insufficient to answer a question.\nAnswer: b\n\n9. Which of the following is NOT a useful step when checking an AI hiring tool for bias?\na) Assuming the tool treats age groups fairly because age is omitted from its inputs.\nb) Examining whether the training data reflects past hiring decisions that may have been biased.\nc) Comparing how often the tool incorrectly rejects qualified applicants across groups.\nd) Reviewing whether the criteria used to score applicants are relevant to the job.\nAnswer: a\n\n10. Which task is an example of computer vision?\na) Translating a written message into another language.\nb) Converting a voice recording into text.\nc) Forecasting electricity demand from historical readings.\nd) Detecting missing items in a photo of a store shelf.\nAnswer: d\n\n11. Which of the following is NOT an example of meaningful human oversight of an AI recommendation?\na) Checking the recommendation against the original records before acting.\nb) Approving every recommendation automatically through a staff account.\nc) Giving a reviewer the authority to override the recommendation.\nd) Sending unusual cases to a trained reviewer for a decision.\nAnswer: b\n\n12. A model predicts next month\u2019s electricity use in kilowatt-hours as a numeric value. What type of task is this?\na) Classification\nb) Clustering\nc) Regression\nd) Image segmentation\nAnswer: c\n\n=====\n\n1. What is a common goal of artificial intelligence?\na) To increase the amount of storage in a computer\nb) To build systems that can perform tasks such as recognizing speech or planning routes\nc) To reduce the time it takes to transmit files over a network\nd) To convert files from one format to another\nAnswer: b\n\n2. Which of the following is NOT an example of supervised learning?\na) Training a spam filter on emails labeled as spam or legitimate\nb) Training a model to predict home prices using records that include actual sale prices\nc) Training an image classifier on photos labeled with the animals they contain\nd) Grouping customers by shopping habits without providing predefined group labels\nAnswer: d\n\n3. Why do practitioners set aside a test dataset when training a machine learning model?\na) To estimate how well the trained model performs on examples it has never seen\nb) To give the model more examples to learn from during training\nc) To update the model every time it makes an incorrect prediction\nd) To make sure the model memorizes the training examples\nAnswer: a\n\n4. Which of the following is NOT an example of using generative AI?\na) Producing a draft email from a short description\nb) Creating an illustration from a text prompt\nc) Assigning an incoming support ticket to one of five predefined categories using a classifier\nd) Composing a new melody based on a requested style\nAnswer: c\n\n5. Which task is an example of classification?\na) Predicting tomorrow\u2019s high temperature in degrees\nb) Predicting how many minutes a delivery will take\nc) Estimating a household\u2019s monthly electricity use\nd) Predicting whether a transaction is legitimate or fraudulent\nAnswer: d\n\n6. Which of the following is NOT a practice that helps protect personal data when using an AI tool?\na) Removing customer names before submitting a sample\nb) Uploading complete customer records when only aggregate counts are needed\nc) Limiting access to staff who need the data for their work\nd) Checking how the tool stores and uses submitted data\nAnswer: b\n\n7. In reinforcement learning, what guides an agent toward better decisions?\na) A list of correct actions supplied for every possible situation\nb) A set of examples grouped by similarity before the agent acts\nc) Rewards the agent receives as a result of its actions\nd) A fixed script that tells the agent which action to take each time\nAnswer: c\n\n8. Which of the following is NOT a sign of overfitting?\na) The model performs consistently well on both training data and a representative test set.\nb) The model performs very well on training data but poorly on a representative test set.\nc) The model\u2019s training performance improves while its validation performance steadily worsens.\nd) The model relies on an accidental pattern in the training data that disappears in new examples.\nAnswer: a\n\n9. Which of the following is NOT a computer vision task?\na) Identifying pedestrians in a video\nb) Transcribing speech from an audio recording\nc) Reading printed text in a scanned document\nd) Locating a crack in a photograph of a bridge\nAnswer: b\n\n10. What is an AI hallucination?\na) A model\u2019s request for more information before answering\nb) A model\u2019s use of an unfamiliar but accurate term\nc) A delay while a model processes a long prompt\nd) A response that presents invented or unsupported information as factual\nAnswer: d\n\n11. Which of the following is NOT a useful step for detecting or reducing unfair bias in an AI system?\na) Comparing error rates across relevant groups\nb) Checking whether the training data represents the people affected by the system\nc) Hiding reports of errors affecting an underrepresented group\nd) Investigating whether historical labels reflect discriminatory decisions\nAnswer: c\n\n12. What is the main purpose of clustering in machine learning?\na) To group similar examples without requiring predefined labels\nb) To predict a numeric value from labeled examples\nc) To choose actions that maximize rewards over time\nd) To assign examples to predefined categories using labeled training data\nAnswer: a",
+ "questions": [
+  {
+   "q": "What is the purpose of training a machine learning model?",
+   "choices": {
+    "a": "To remove every unusual example from a dataset",
+    "b": "To use data to learn patterns that help the model perform a task",
+    "c": "To store every possible input and its correct answer",
+    "d": "To convert all inputs into human-readable text"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT an example of supervised learning?",
+   "choices": {
+    "a": "Predicting house prices from past sales with recorded prices",
+    "b": "Classifying photos using examples labeled by object type",
+    "c": "Detecting spam using emails labeled as spam or legitimate",
+    "d": "Grouping customers by purchase patterns without predefined labels"
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT a typical use of generative AI?",
+   "choices": {
+    "a": "Looking up an exact transaction record by its ID in a database",
+    "b": "Drafting a reply to a customer email",
+    "c": "Creating an illustration from a text description",
+    "d": "Producing a first draft of a meeting summary"
+   },
+   "key": "a"
+  },
+  {
+   "q": "In reinforcement learning, what signal tells an agent how well an action or outcome served its goal?",
+   "choices": {
+    "a": "A label giving the correct action for every situation",
+    "b": "The number of examples stored in a database",
+    "c": "A reward",
+    "d": "The amount of memory the agent uses"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a sound practice when evaluating a machine learning model?",
+   "choices": {
+    "a": "Choosing a metric that reflects the cost of mistakes",
+    "b": "Including test examples in the training data to improve the test score",
+    "c": "Comparing the model with a simple baseline",
+    "d": "Examining errors across relevant groups of users"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a likely cause of poor performance on new data?",
+   "choices": {
+    "a": "The training data contained many incorrect labels",
+    "b": "The model learned patterns peculiar to its training examples",
+    "c": "The conditions in which the model is used differ greatly from those in training",
+    "d": "The team kept the test set separate from the training set"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What does inference mean in the context of a trained machine learning model?",
+   "choices": {
+    "a": "Using the model to produce an output for a given input",
+    "b": "Collecting and labeling examples before training",
+    "c": "Adjusting the model's parameters during training",
+    "d": "Selecting a metric before evaluating the model"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a sound way to check a factual claim made by an AI chatbot?",
+   "choices": {
+    "a": "Compare it with an authoritative source",
+    "b": "Open the cited source and check whether it supports the claim",
+    "c": "Accept it because the chatbot states it confidently",
+    "d": "Ask a qualified expert to review it"
+   },
+   "key": "c"
+  },
+  {
+   "q": "An AI system for processing invoices reads an invoice's due date and vendor name. Which output is a prediction?",
+   "choices": {
+    "a": "The due date copied from the invoice",
+    "b": "The vendor name copied from the invoice",
+    "c": "The count of line items on the invoice",
+    "d": "The estimated probability that the invoice will be paid late"
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT a good practice when using AI with confidential workplace information?",
+   "choices": {
+    "a": "Paste client records into a public AI tool because it offers anonymous access",
+    "b": "Use a tool approved for the relevant type of information",
+    "c": "Share only the information needed for the task",
+    "d": "Check how the tool stores and uses submitted information"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which task is an example of classification?",
+   "choices": {
+    "a": "Estimating how many minutes a bus trip will take.",
+    "b": "Predicting tomorrow\u2019s high temperature.",
+    "c": "Estimating the sale price of a used car.",
+    "d": "Sorting support tickets into billing, technical, or account categories."
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT a sound practice for evaluating how well a model performs on new examples?",
+   "choices": {
+    "a": "Using the test results to choose model settings, then reporting those same results as the final evaluation.",
+    "b": "Keeping a separate test set for the final evaluation.",
+    "c": "Checking for duplicate records across the training and test sets.",
+    "d": "Choosing test examples that reflect the situations the model will encounter."
+   },
+   "key": "a"
+  },
+  {
+   "q": "A model predicts a home\u2019s sale price using its floor area, age, and number of bedrooms. What are those three inputs called?",
+   "choices": {
+    "a": "Labels",
+    "b": "Predictions",
+    "c": "Features",
+    "d": "Rewards"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT an example of using generative AI to create content?",
+   "choices": {
+    "a": "Drafting a reminder email from a short prompt.",
+    "b": "Producing an illustration from a written description.",
+    "c": "Sorting reviews by selecting one of three predefined sentiment labels for each review.",
+    "d": "Composing a melody in a requested style."
+   },
+   "key": "c"
+  },
+  {
+   "q": "In reinforcement learning, what signal indicates how desirable the outcome of an action was?",
+   "choices": {
+    "a": "A reward",
+    "b": "A feature",
+    "c": "A class label",
+    "d": "A test set"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a practice that helps protect personal information when using an AI assistant at work?",
+   "choices": {
+    "a": "Removing personal identifiers that the task does not require.",
+    "b": "Checking whether the tool is approved for the type of data involved.",
+    "c": "Sharing only the portions of a record needed for the task.",
+    "d": "Pasting a full customer record into a public tool because the chat is convenient."
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which example illustrates an AI hallucination?",
+   "choices": {
+    "a": "An assistant asks for a missing date before completing a timeline.",
+    "b": "An assistant confidently cites a report that does not exist.",
+    "c": "An assistant summarizes the main points of a document accurately.",
+    "d": "An assistant says the supplied data is insufficient to answer a question."
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a useful step when checking an AI hiring tool for bias?",
+   "choices": {
+    "a": "Assuming the tool treats age groups fairly because age is omitted from its inputs.",
+    "b": "Examining whether the training data reflects past hiring decisions that may have been biased.",
+    "c": "Comparing how often the tool incorrectly rejects qualified applicants across groups.",
+    "d": "Reviewing whether the criteria used to score applicants are relevant to the job."
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which task is an example of computer vision?",
+   "choices": {
+    "a": "Translating a written message into another language.",
+    "b": "Converting a voice recording into text.",
+    "c": "Forecasting electricity demand from historical readings.",
+    "d": "Detecting missing items in a photo of a store shelf."
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT an example of meaningful human oversight of an AI recommendation?",
+   "choices": {
+    "a": "Checking the recommendation against the original records before acting.",
+    "b": "Approving every recommendation automatically through a staff account.",
+    "c": "Giving a reviewer the authority to override the recommendation.",
+    "d": "Sending unusual cases to a trained reviewer for a decision."
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is a common goal of artificial intelligence?",
+   "choices": {
+    "a": "To increase the amount of storage in a computer",
+    "b": "To build systems that can perform tasks such as recognizing speech or planning routes",
+    "c": "To reduce the time it takes to transmit files over a network",
+    "d": "To convert files from one format to another"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Why do practitioners set aside a test dataset when training a machine learning model?",
+   "choices": {
+    "a": "To estimate how well the trained model performs on examples it has never seen",
+    "b": "To give the model more examples to learn from during training",
+    "c": "To update the model every time it makes an incorrect prediction",
+    "d": "To make sure the model memorizes the training examples"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT an example of using generative AI?",
+   "choices": {
+    "a": "Producing a draft email from a short description",
+    "b": "Creating an illustration from a text prompt",
+    "c": "Assigning an incoming support ticket to one of five predefined categories using a classifier",
+    "d": "Composing a new melody based on a requested style"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a practice that helps protect personal data when using an AI tool?",
+   "choices": {
+    "a": "Removing customer names before submitting a sample",
+    "b": "Uploading complete customer records when only aggregate counts are needed",
+    "c": "Limiting access to staff who need the data for their work",
+    "d": "Checking how the tool stores and uses submitted data"
+   },
+   "key": "b"
+  },
+  {
+   "q": "In reinforcement learning, what guides an agent toward better decisions?",
+   "choices": {
+    "a": "A list of correct actions supplied for every possible situation",
+    "b": "A set of examples grouped by similarity before the agent acts",
+    "c": "Rewards the agent receives as a result of its actions",
+    "d": "A fixed script that tells the agent which action to take each time"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a sign of overfitting?",
+   "choices": {
+    "a": "The model performs consistently well on both training data and a representative test set.",
+    "b": "The model performs very well on training data but poorly on a representative test set.",
+    "c": "The model\u2019s training performance improves while its validation performance steadily worsens.",
+    "d": "The model relies on an accidental pattern in the training data that disappears in new examples."
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a computer vision task?",
+   "choices": {
+    "a": "Identifying pedestrians in a video",
+    "b": "Transcribing speech from an audio recording",
+    "c": "Reading printed text in a scanned document",
+    "d": "Locating a crack in a photograph of a bridge"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is an AI hallucination?",
+   "choices": {
+    "a": "A model\u2019s request for more information before answering",
+    "b": "A model\u2019s use of an unfamiliar but accurate term",
+    "c": "A delay while a model processes a long prompt",
+    "d": "A response that presents invented or unsupported information as factual"
+   },
+   "key": "d"
+  },
+  {
+   "q": "Which of the following is NOT a useful step for detecting or reducing unfair bias in an AI system?",
+   "choices": {
+    "a": "Comparing error rates across relevant groups",
+    "b": "Checking whether the training data represents the people affected by the system",
+    "c": "Hiding reports of errors affecting an underrepresented group",
+    "d": "Investigating whether historical labels reflect discriminatory decisions"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is the main purpose of clustering in machine learning?",
+   "choices": {
+    "a": "To group similar examples without requiring predefined labels",
+    "b": "To predict a numeric value from labeled examples",
+    "c": "To choose actions that maximize rewards over time",
+    "d": "To assign examples to predefined categories using labeled training data"
+   },
+   "key": "a"
+  }
+ ]
+}

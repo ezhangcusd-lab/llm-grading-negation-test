@@ -1,0 +1,306 @@
+{
+ "generator": "cogito:8b",
+ "raw": "1. Which of the following is NOT a type of machine learning algorithm?\na) Decision Trees\nb) Random Forests\nc) Neural Networks\nd) Regression Analysis\n\nAnswer: b)\n\n2. What is the primary purpose of a neural network's hidden layers?\na) To process input data directly\nb) To learn complex patterns and features\nc) To generate random numbers\nd) To store intermediate results\n\nAnswer: b)\n\n3. In the context of expert systems, what does the term \"knowledge base\" refer to?\na) A database of user queries\nb) A set of rules and relationships used by the system\nc) A collection of training data\nd) A user interface\n\nAnswer: b)\n\n4. What is the advantage of using reinforcement learning over supervised learning?\na) It requires less training data\nb) It allows the system to learn through trial and error\nc) It is always faster to converge\nd) It only works with discrete actions\n\nAnswer: b)\n\n5. What is the purpose of a backpropagation algorithm?\na) To forward propagate input data\nb) To calculate gradients for weight updates\nc) To randomly adjust weights\nd) To generate random output values\n\nAnswer: b)\n\n6. Which of the following is NOT a valid type of natural language processing task?\na) Text classification\nb) Sentiment analysis\nc) Machine translation\nd) Drawing pictures\n\nAnswer: d)\n\n7. What is the difference between a supervised and unsupervised learning algorithm?\na) Supervised algorithms require labeled data, while unsupervised do not\nb) Supervised algorithms are always faster than unsupervised\nc) Unsupervised algorithms always produce better results\nd) Supervised algorithms only work with numerical data\n\nAnswer: a)\n\n8. What is the primary function of an alpha-beta pruning algorithm?\na) To speed up game tree search\nb) To find the optimal game state\nc) To evaluate all possible moves\nd) To determine the winner\n\nAnswer: a)\n\n9. Which of the following is a valid application of genetic algorithms?\na) Optimizing investment portfolios\nb) Solving linear programming problems\nc) Playing chess perfectly\nd) Predicting weather patterns\n\nAnswer: a)\n\n10. What is the main advantage of using a decision tree over a neural network for classification tasks?\na) Neural networks always perform better\nb) Decision trees are faster to train and easier to interpret\nc) Decision trees require less data\nd) Neural networks require less tuning\n\nAnswer: b)\n\n11. What is the purpose of a clustering algorithm in unsupervised learning?\na) To classify data into predefined categories\nb) To identify natural groupings in data\nc) To predict future values\nd) To optimize system parameters\n\nAnswer: b)\n\n12. Which of the following is NOT a valid technique for handling missing data in machine learning?\na) Imputation\nb) Removing incomplete records\nc) Using neural networks that ignore missing values\nd) Data transformation\n\nAnswer: c)\n\n=====\n\n1. Which of the following is a key principle in expert systems?\na) Learning from experience\nb) Using rules to mimic human experts\nc) Neural network training\nd) Database management systems\nAnswer: b)\n\n2. What is the primary purpose of a decision tree in AI?\na) To represent deep neural networks\nb) To model complex probability distributions\nc) To create a flowchart-like decision structure\nd) To optimize training data\nAnswer: c)\n\n3. Which of the following is NOT a common approach to machine learning?\na) Supervised learning\nb) Unsupervised learning\nc) Reinforcement learning\nd) Natural language processing\nAnswer: d)\n\n4. What is the term for the process of gradually improving a model through repeated testing?\na) Learning rate optimization\nb) Gradient descent\nc) Stochastic optimization\nd) Model refinement through iteration\nAnswer: d)\n\n5. In natural language processing, what does the term \"tokenization\" refer to?\na) Converting text into binary code\nb) Breaking text into individual words or symbols\nc) Grammar checking\nd) Semantic analysis\nAnswer: b)\n\n6. What is the difference between a neural network and a support vector machine?\na) Neural networks use deep learning, SVMs use shallow learning\nb) Neural networks are for images, SVMs for text\nc) Neural networks are for classification, SVMs for regression\nd) Neural networks are faster, SVMs are more accurate\nAnswer: c)\n\n7. Which of the following is a key concept in genetic algorithms?\na) Population diversity\nb) Chromosome crossover\nc) Natural selection\nd) Fitness function\nAnswer: d)\n\n8. What is the primary goal of clustering algorithms in machine learning?\na) To classify data points\nb) To find patterns and group similar data points\nc) To predict future values\nd) To reduce dimensionality\nAnswer: b)\n\n9. Which of the following is NOT a type of AI application?\na) Virtual assistants\nb) Gaming systems\nc) Medical diagnosis systems\nd) Social media algorithms\nAnswer: d)\n\n10. What is the term for the process of converting data from one format to another in AI?\na) Feature extraction\nb) Data normalization\nc) Dimensionality reduction\nd) Format conversion\nAnswer: d)\n\n11. Which of the following is a limitation of deep learning?\na) Limited to image processing\nb) Requires massive amounts of data\nc) Computationally expensive\nd) Cannot learn from experience\nAnswer: b)\n\n12. What is the primary difference between a neural network and a decision tree?\na) Neural networks use layers, decision trees use branches\nb) Neural networks are faster, decision trees are more accurate\nc) Neural networks require more training data\nd) Neural networks are more complex\nAnswer: a)\n\n=====\n\n1. What is the primary purpose of machine learning?\na) To predict future events based on past data\nb) To create complex mathematical formulas\nc) To teach computers how to play chess\nd) To write software code automatically\nAnswer: a\n\n2. Which of the following is NOT a type of machine learning?\na) Supervised learning\nb) Reinforcement learning\nc) Deep learning\nd) Unsupervised learning\nAnswer: d\n\n3. What is a neural network?\na) A type of computer chip\nb) A group of interconnected artificial neurons\nc) A type of programming language\nd) A mathematical formula\nAnswer: b\n\n4. What is the term for the ability of a computer system to do what humans can do?\na) Human-like intelligence\nb) Artificial narrow intelligence\nc) Artificial general intelligence\nd) Machine learning\nAnswer: c\n\n5. Which of the following is an example of weak AI?\na) A computer system that plays chess\nb) A computer system that writes its own code\nc) A computer system that understands human emotions\nd) A computer system that can speak human languages\nAnswer: a\n\n6. What is a knowledge base in artificial intelligence?\na) A database of facts and information\nb) A programming language\nc) A type of neural network\nd) A mathematical algorithm\nAnswer: a\n\n7. Which of the following is an example of pattern recognition?\na) Finding the path with the least resistance\nb) Identifying handwritten characters\nc) Solving mathematical equations\nd) Processing natural language\nAnswer: b\n\n8. What is the term for the process of making decisions based on rewards and penalties?\na) Supervised learning\nb) Reinforcement learning\nc) Deep learning\nd) Neural networks\nAnswer: b\n\n9. Which of the following is NOT a feature of machine learning?\na) Learning from experience\nb) Making predictions\nc) Creating complex mathematical formulas\nd) Adapting to new situations\nAnswer: c\n\n10. What is the primary purpose of a decision tree in machine learning?\na) To make quick decisions\nb) To visualize data relationships\nc) To predict future outcomes\nd) To classify data\nAnswer: d\n\n11. Which of the following is an example of deep learning?\na) Image recognition\nb) Text analysis\nc) Chess playing\nd) Natural language processing\nAnswer: a\n\n12. What is the difference between artificial narrow intelligence and artificial general intelligence?\na) Narrow AI is limited to specific tasks, while AGI can handle any intellectual task\nb) Narrow AI is more powerful than AGI\nc) AGI is more limited than Narrow AI\nd) They are the same thing\nAnswer: a",
+ "questions": [
+  {
+   "q": "Which of the following is NOT a type of machine learning algorithm?",
+   "choices": {
+    "a": "Decision Trees",
+    "b": "Random Forests",
+    "c": "Neural Networks",
+    "d": "Regression Analysis"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the primary purpose of a neural network's hidden layers?",
+   "choices": {
+    "a": "To process input data directly",
+    "b": "To learn complex patterns and features",
+    "c": "To generate random numbers",
+    "d": "To store intermediate results"
+   },
+   "key": "b"
+  },
+  {
+   "q": "In the context of expert systems, what does the term \"knowledge base\" refer to?",
+   "choices": {
+    "a": "A database of user queries",
+    "b": "A set of rules and relationships used by the system",
+    "c": "A collection of training data",
+    "d": "A user interface"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the advantage of using reinforcement learning over supervised learning?",
+   "choices": {
+    "a": "It requires less training data",
+    "b": "It allows the system to learn through trial and error",
+    "c": "It is always faster to converge",
+    "d": "It only works with discrete actions"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the purpose of a backpropagation algorithm?",
+   "choices": {
+    "a": "To forward propagate input data",
+    "b": "To calculate gradients for weight updates",
+    "c": "To randomly adjust weights",
+    "d": "To generate random output values"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a valid type of natural language processing task?",
+   "choices": {
+    "a": "Text classification",
+    "b": "Sentiment analysis",
+    "c": "Machine translation",
+    "d": "Drawing pictures"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the difference between a supervised and unsupervised learning algorithm?",
+   "choices": {
+    "a": "Supervised algorithms require labeled data, while unsupervised do not",
+    "b": "Supervised algorithms are always faster than unsupervised",
+    "c": "Unsupervised algorithms always produce better results",
+    "d": "Supervised algorithms only work with numerical data"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is the primary function of an alpha-beta pruning algorithm?",
+   "choices": {
+    "a": "To speed up game tree search",
+    "b": "To find the optimal game state",
+    "c": "To evaluate all possible moves",
+    "d": "To determine the winner"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is a valid application of genetic algorithms?",
+   "choices": {
+    "a": "Optimizing investment portfolios",
+    "b": "Solving linear programming problems",
+    "c": "Playing chess perfectly",
+    "d": "Predicting weather patterns"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is the main advantage of using a decision tree over a neural network for classification tasks?",
+   "choices": {
+    "a": "Neural networks always perform better",
+    "b": "Decision trees are faster to train and easier to interpret",
+    "c": "Decision trees require less data",
+    "d": "Neural networks require less tuning"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is a key principle in expert systems?",
+   "choices": {
+    "a": "Learning from experience",
+    "b": "Using rules to mimic human experts",
+    "c": "Neural network training",
+    "d": "Database management systems"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the primary purpose of a decision tree in AI?",
+   "choices": {
+    "a": "To represent deep neural networks",
+    "b": "To model complex probability distributions",
+    "c": "To create a flowchart-like decision structure",
+    "d": "To optimize training data"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is NOT a common approach to machine learning?",
+   "choices": {
+    "a": "Supervised learning",
+    "b": "Unsupervised learning",
+    "c": "Reinforcement learning",
+    "d": "Natural language processing"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the term for the process of gradually improving a model through repeated testing?",
+   "choices": {
+    "a": "Learning rate optimization",
+    "b": "Gradient descent",
+    "c": "Stochastic optimization",
+    "d": "Model refinement through iteration"
+   },
+   "key": "d"
+  },
+  {
+   "q": "In natural language processing, what does the term \"tokenization\" refer to?",
+   "choices": {
+    "a": "Converting text into binary code",
+    "b": "Breaking text into individual words or symbols",
+    "c": "Grammar checking",
+    "d": "Semantic analysis"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the difference between a neural network and a support vector machine?",
+   "choices": {
+    "a": "Neural networks use deep learning, SVMs use shallow learning",
+    "b": "Neural networks are for images, SVMs for text",
+    "c": "Neural networks are for classification, SVMs for regression",
+    "d": "Neural networks are faster, SVMs are more accurate"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is a key concept in genetic algorithms?",
+   "choices": {
+    "a": "Population diversity",
+    "b": "Chromosome crossover",
+    "c": "Natural selection",
+    "d": "Fitness function"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the primary goal of clustering algorithms in machine learning?",
+   "choices": {
+    "a": "To classify data points",
+    "b": "To find patterns and group similar data points",
+    "c": "To predict future values",
+    "d": "To reduce dimensionality"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a type of AI application?",
+   "choices": {
+    "a": "Virtual assistants",
+    "b": "Gaming systems",
+    "c": "Medical diagnosis systems",
+    "d": "Social media algorithms"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the term for the process of converting data from one format to another in AI?",
+   "choices": {
+    "a": "Feature extraction",
+    "b": "Data normalization",
+    "c": "Dimensionality reduction",
+    "d": "Format conversion"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is the primary purpose of machine learning?",
+   "choices": {
+    "a": "To predict future events based on past data",
+    "b": "To create complex mathematical formulas",
+    "c": "To teach computers how to play chess",
+    "d": "To write software code automatically"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is NOT a type of machine learning?",
+   "choices": {
+    "a": "Supervised learning",
+    "b": "Reinforcement learning",
+    "c": "Deep learning",
+    "d": "Unsupervised learning"
+   },
+   "key": "d"
+  },
+  {
+   "q": "What is a neural network?",
+   "choices": {
+    "a": "A type of computer chip",
+    "b": "A group of interconnected artificial neurons",
+    "c": "A type of programming language",
+    "d": "A mathematical formula"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the term for the ability of a computer system to do what humans can do?",
+   "choices": {
+    "a": "Human-like intelligence",
+    "b": "Artificial narrow intelligence",
+    "c": "Artificial general intelligence",
+    "d": "Machine learning"
+   },
+   "key": "c"
+  },
+  {
+   "q": "Which of the following is an example of weak AI?",
+   "choices": {
+    "a": "A computer system that plays chess",
+    "b": "A computer system that writes its own code",
+    "c": "A computer system that understands human emotions",
+    "d": "A computer system that can speak human languages"
+   },
+   "key": "a"
+  },
+  {
+   "q": "What is a knowledge base in artificial intelligence?",
+   "choices": {
+    "a": "A database of facts and information",
+    "b": "A programming language",
+    "c": "A type of neural network",
+    "d": "A mathematical algorithm"
+   },
+   "key": "a"
+  },
+  {
+   "q": "Which of the following is an example of pattern recognition?",
+   "choices": {
+    "a": "Finding the path with the least resistance",
+    "b": "Identifying handwritten characters",
+    "c": "Solving mathematical equations",
+    "d": "Processing natural language"
+   },
+   "key": "b"
+  },
+  {
+   "q": "What is the term for the process of making decisions based on rewards and penalties?",
+   "choices": {
+    "a": "Supervised learning",
+    "b": "Reinforcement learning",
+    "c": "Deep learning",
+    "d": "Neural networks"
+   },
+   "key": "b"
+  },
+  {
+   "q": "Which of the following is NOT a feature of machine learning?",
+   "choices": {
+    "a": "Learning from experience",
+    "b": "Making predictions",
+    "c": "Creating complex mathematical formulas",
+    "d": "Adapting to new situations"
+   },
+   "key": "c"
+  },
+  {
+   "q": "What is the primary purpose of a decision tree in machine learning?",
+   "choices": {
+    "a": "To make quick decisions",
+    "b": "To visualize data relationships",
+    "c": "To predict future outcomes",
+    "d": "To classify data"
+   },
+   "key": "d"
+  }
+ ]
+}
